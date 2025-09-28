@@ -1,0 +1,31 @@
+.container{
+        margin-left: 5em;
+}
+
+.container h2,h3{
+    text-align: left;
+}
+
+.box_cont{
+  display: flex;
+  /* justify-content: space-evenly; */
+  align-items: left;
+}
+
+.box{
+    border-radius: 0.4em;
+    padding: 5px 10px;
+    color: white;
+    width: 20em;
+    margin-right: 3em;
+}
+
+.box h4{
+    text-align: left;
+    font-size: 1.2em;
+}
+
+.box p {
+    font-size: 2em;
+    text-align: left;
+}

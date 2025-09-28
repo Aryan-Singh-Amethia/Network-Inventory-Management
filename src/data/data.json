@@ -1,0 +1,22 @@
+{
+   "data" : [
+    {
+      "id" : "1",
+      "action" : "Add Device",
+      "timestamp" : "2024-10-28 21:09:23",
+      "detail" : "Added Cisco router to inventory"
+    },
+    {
+      "id" : "2",
+      "action" : "Update Warranty",
+      "timestamp" : "2024-10-28 21:09:23",
+      "detail" : "Updated Warranty for Netgear switch"
+    },
+    {
+      "id" : "3",
+      "action" : "Delete Device",
+      "timestamp" : "2024-10-28 21:09:23",
+      "detail" : "Removed HP firewall from HP Inventory"
+    }
+   ] 
+}
